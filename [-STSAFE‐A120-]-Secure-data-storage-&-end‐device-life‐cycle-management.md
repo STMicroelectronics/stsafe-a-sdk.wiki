@@ -5,9 +5,13 @@ By leveraging its tamper-resistant architecture, the STSAFE-A120 provides a secu
 
 This isolation of critical data within the secure element ensures robust protection against unauthorized access, extraction, or manipulation, thereby enhancing the overall trustworthiness of the device.
 
-![Drill_read_zone_1](https://github.st.com/user-attachments/assets/20c8fb7e-bd9e-4db4-abe2-1071b9e2f413)
+<p align="center">
+  <img width="446" height="404" alt="image" src="https://github.com/user-attachments/assets/204eec93-b8b5-4ab1-86f6-43e693c2fdc8" />
+</p>
 
-![battery_charger_decrement_zone](https://github.st.com/user-attachments/assets/3a40e6f5-cb6d-49bd-8132-72e09d133e1a)
+<p align="center">
+  <img width="695" height="241" alt="image" src="https://github.com/user-attachments/assets/3b565f6f-0e8d-44dd-9ef0-7d66daa1035d" />
+</p>
 
 The integration of STSAFE-A120 devices provides several key security benefits:
 
@@ -58,9 +62,13 @@ This memory is partitioned into logical zones, as defined in the chip personaliz
 
 Below is an extract from the [STSAFE-A120 SPL05 Generic sample profile description](https://www.st.com/resource/en/application_note/an6053-stsafea120-spl05-generic-sample-profile-description-stmicroelectronics.pdf), illustrating device User-NVM partitioning:
 
-![SPL05_User_NVM_Partitioning](https://github.st.com/user-attachments/assets/e4bb7293-a206-47d5-86c5-d1fbd411d20a)
+<p align="center">
+  <img width="906" height="1064" alt="image" src="https://github.com/user-attachments/assets/33d81c22-8d97-4668-931e-1db73e64cb37" />
+</p>
 
-![SPL05_User_NVM_Partitioning_ext](https://github.st.com/user-attachments/assets/cb954ac1-a8ca-4682-b8ee-dad38f562f45)
+<p align="center">
+  <img width="878" height="532" alt="image" src="https://github.com/user-attachments/assets/f7e44333-480a-40a1-a9fb-f40977b20bb7" />
+</p>
 
 > **Note:**  
 > STSAFE-A120 User-NVM can be pre-provisioned with custom partitioning data that are part of a static personalization profile defining the number of zones, their sizes, and the presence of one-way counters.  
@@ -85,8 +93,9 @@ User-NVM Data Zones are memory blocks accessible by the host processor using Rea
 These zones are suitable for storing configuration data, logs, and other non-counter information.  
 Following diagram shows the interaction performed between Host processor and STSAFE-A120 when reading and updating a zone. 
 
-![image](https://github.st.com/user-attachments/assets/64d7ade2-0797-4ec0-8c0f-0500d1a00ea6)
-
+<p align="center">
+  <img width="595" height="265" alt="image" src="https://github.com/user-attachments/assets/1bab02e2-34dd-4b47-ae7b-8aac8db9a8da" />
+</p>
 
 When updating a zone, atomicity can be requested to ensure data integrity.  
 If a power failure interrupts command processing, atomicity guarantees that the update is either fully completed or not performed at all, preventing partial writes and data corruption.
@@ -106,7 +115,9 @@ All decrement operations are atomic, ensuring data consistency even in the event
 
 The following diagram shows the interaction performed between Host processor and STSAFE-A120 when reading and decrementing a User-NVM counter zone. 
 
-![image](https://github.st.com/user-attachments/assets/baa9038a-da53-4d22-95d3-557a855d6d00)
+<p align="center">
+  <img width="665" height="265" alt="image" src="https://github.com/user-attachments/assets/26c0cc07-43b6-4ca2-9112-a366116a6999" />
+</p>
 
 ## User NVM Zones Access Conditions
 
@@ -139,13 +150,17 @@ The possible values for these access conditions are:
 when AC is set to "Host" , interactions Message Authentication Codes (MAC) ensure authenticity and integrity of commands and responses, protecting against malicious data injection during updates.  
 The following diagram shows the interaction performed between Host processor and STSAFE-A120 when updating a User-NVM data zone through host authenticated channel. 
 
-![image](https://github.st.com/user-attachments/assets/77ac78d6-d2b3-467e-9a77-2d62f1de2340)
+<p align="center">
+  <img width="674" height="358" alt="image" src="https://github.com/user-attachments/assets/9aefa712-2e6d-467a-b6a9-30423d24599e" />
+</p>
 
 On top of Zone Access condition, Host key encryption can be enabled at the User-NVM command level (read/update/decrement).  
 Enabling this option allows to encrypt the exchanges performed between Host and STSAFE-A120.  
 The following diagram shows the interaction performed between Host processor and STSAFE-A120 when updating a User-NVM data zone through host secure channel. 
 
-![image](https://github.st.com/user-attachments/assets/6382866f-8209-4400-8a0a-792787c36dae)
+<p align="center">
+<img width="569" height="582" alt="image" src="https://github.com/user-attachments/assets/cd44bfd8-2902-41ec-aa17-413942debeb7" />
+</p>
 
 > **IMPORTANT:**  
 > In STSAFE-A120, Host key encryption can be enabled at the command level (read/update/decrement), not at the zone level.  
@@ -155,8 +170,8 @@ The following diagram shows the interaction performed between Host processor and
 
 The following examples illustrates the use of STSAFE-A120 for End-Device Secure Storage and Usage Monitoring
 
-- [STSAFE-A120 Secure Data Storage Counter Access Example](#STSAFE-A120_secure_data_storage_counter_accesses)
-- [STSAFE-A120_secure_data_storage_zone_accesses](#STSAFE-A120_secure_data_storage_zone_accesses)
+- [STSAFE-A120 Secure Data Storage Counter Access Example](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-Example-%5D-Secure-data-storage-counter-access)
+- [STSAFE-A120_secure_data_storage_zone_accesses](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-Example-%5D-secure-data-storage-zone-access)
 
 ---
 
