@@ -20,7 +20,7 @@
   * [Host Secure channel](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-Host-secure-channel)
   * [Symmetric key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Symmetric-key-table)
 * [Standard Use-cases](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-STSAFE-A120-standard-use-cases)
-  * [End-Device identity and authentication](https://github.st.com/STInternal-CS-Authentication/STSAFE-A120-_-examples-_-internal/wiki/End-device-identity-and-authentication)
+  * [End-Device identity and authentication](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-End%E2%80%90Device-identity-and-authentication)
   * [Secure data storage & end-device life-cycle management](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-Secure-data-storage-&-end%E2%80%90device-life%E2%80%90cycle-management)
   * [Cryptographic companion](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-Cryptographic-companion)
 * Product Perso Profile
@@ -59,10 +59,8 @@
 
 ***
 
-
-
 ### Training and FAQs  
-* [Hands-on 1 : Getting started]()
-* [Hands-on 2 : Device Authentication]()
-* [Hands-on 3 : Host key Management]()
+* [Hands-on 1 : Getting started (under publication) ]()
+* [Hands-on 2 : Device Authentication (under publication) ]()
+* [Hands-on 3 : Host key Management (under publication) ]()
 * [FAQ]()
