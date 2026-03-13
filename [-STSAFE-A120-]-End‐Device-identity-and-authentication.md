@@ -13,7 +13,7 @@ All sensitive operations are performed internally within the secure element, ens
 Devices equipped with the STSAFE-A120 can participate in challenge-response authentication protocols, interact securely with servers or cloud platforms, and prevent unauthorized access.  
 Only devices with valid credentials can successfully authenticate, significantly enhancing the overall security posture of the system.
 
-<img width="782" height="430" alt="image" src="https://github.com/user-attachments/assets/ad81bc92-0b54-4f89-91b1-fad255443b1b" />
+<img width="1384" height="765" alt="image" src="https://github.com/user-attachments/assets/0f294744-6094-4c67-a404-32fc0c018409" />
 
 The integration of STSAFE-A120 devices provides several key security benefits:
 
