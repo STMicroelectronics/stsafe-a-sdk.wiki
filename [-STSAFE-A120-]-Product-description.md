@@ -5,7 +5,9 @@ These secure elements are engineered to deliver authentication, confidentiality,
 
 STSAFE-A devices are compliant with stringent security certifications and are delivered as turnkey solutions, complete with pre-provisioned secrets and certificates, as well as comprehensive software libraries and drivers to facilitate secure and seamless integration into customer platforms.
 
-<img width="387" height="288" alt="image" src="https://github.com/user-attachments/assets/ecaa101b-ace1-4752-ac0c-5877b49bde21" />
+<p align="center">
+  <img width="387" height="288" alt="image" src="https://github.com/user-attachments/assets/ecaa101b-ace1-4752-ac0c-5877b49bde21" />
+</p>
 
 ## Product Feature Set
 
