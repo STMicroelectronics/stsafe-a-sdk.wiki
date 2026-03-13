@@ -12,7 +12,8 @@
 * [X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
 
 *** 
-### STSAFE-A120 product description and use-cases
+
+### Documentation
 * [Product Description](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Product-description)
   * [Private key table and certificates](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Private-key-table)
   * [Generic Public key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Generic-public-key-table)
