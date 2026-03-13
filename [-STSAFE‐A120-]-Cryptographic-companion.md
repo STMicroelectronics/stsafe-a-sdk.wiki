@@ -81,7 +81,7 @@ Symmetric keys can be provisioned into the device’s symmetric key table via se
 The following interaction diagram illustrates the secure establishment of symmetric keys via ECDHE:
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/1a02f54b-4f20-4410-9b7e-7421cb18b94e" alt="Symmetric key establishment" />
+    <img width="492" height="354" alt="image" src="https://github.com/user-attachments/assets/267f49bd-1e17-4125-8d77-15c71d02a123" />
 </div>
 
 > **NOTE:**  
@@ -93,7 +93,7 @@ New symmetric keys can be derived from existing keys using the `Derive Keys` com
 Derived keys may be stored internally or exported to the host, supporting session key generation and hierarchical key management.
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/9d8356a6-2c71-4ddd-93bb-c1a4e7db0f84" alt="Key derivation" />
+  <img width="530" height="149" alt="image" src="https://github.com/user-attachments/assets/ff965f50-b840-4da1-be31-40e16ea3c2ef" />    
 </div>
 
 > **NOTE:**  
@@ -102,7 +102,7 @@ Derived keys may be stored internally or exported to the host, supporting sessio
 ### Data Encryption
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/dacc72dd-a87b-4017-a9e0-c1538733f806" alt="Data decryption" />
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/f6886ad7-da9e-44ba-aa39-21f02410a641" />
 </div>
 
 > **NOTE:**  
@@ -114,7 +114,7 @@ Decryption of received ciphertext and verification of its integrity are facilita
 Authentication tag verification is supported for AEAD modes.
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/722ed3f3-b903-4ac9-92c8-2efda12d3cd1" alt="Data decryption" />
+    <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/e15ebbe9-3ec4-482f-886e-b560608fc907" />
 </div>
 
 > **NOTE:**  
@@ -126,7 +126,7 @@ The STSAFE-A120 enables generation of MACs to ensure message integrity and authe
 The `Generate MAC` command supports both CMAC and HMAC modes, selectable via key slot and MAC length parameters.
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/e4b5e00e-72fa-49c6-8dec-6e9268eace9a" alt="MAC generation" />
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/23576646-01ff-4225-be72-425fd9b1e6d9" />
 </div>
 
 > **NOTE:**  
@@ -136,8 +136,8 @@ The `Generate MAC` command supports both CMAC and HMAC modes, selectable via key
 
 Received messages can be validated using the `Verify MAC` command, which supports both CMAC and HMAC verification modes.
 
-<div align="center">
-    <img src="https://github.st.com/user-attachments/assets/9fc2836b-dc76-4162-a2ac-5b1841159ec2" alt="MAC verification" />
+<div align="center"> 
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/8c0ecf17-6d40-450e-b89e-2c8d653a8d5d" />
 </div>
 
 > **NOTE:**  
@@ -169,8 +169,8 @@ ECC schemes are employed in the following contexts:
 
 If ECC keys are not pre-provisioned, the STSAFE-A120 can generate new ECC key pairs internally, securely storing the private key in a dedicated slot via the `Generate Key` command.
 
-<div align="center">
-    <img src="https://github.st.com/user-attachments/assets/cdf3a5eb-9e6f-4da9-8060-450de616ecc8" alt="Key pair generation" />
+<div align="center">  
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/3a7e25d7-5b35-4615-9d0d-8699943aeafc" />
 </div>
 
 > **NOTE:**  
@@ -180,16 +180,16 @@ If ECC keys are not pre-provisioned, the STSAFE-A120 can generate new ECC key pa
 
 For device authentication or secure data exchange, the STSAFE-A120 can generate digital signatures over messages or message digests using the `Generate Signature` command or within a signature session (`Start Session [Signature Session]` + `Get Signature`).
 
-<div align="center">
-    <img src="https://github.st.com/user-attachments/assets/1da029ed-d64f-4bbb-b11d-b07ee7c47c5e" alt="Signature generation" />
+<div align="center"> 
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/0d5051e6-f215-4a77-90a5-d91c18066e01" />
 </div>
 
 ### Digital Signature Verification
 
 To authenticate data or the device itself, the STSAFE-A120 verifies digital signatures using the `Verify Signature` command, requiring the public key and signature.
 
-<div align="center">
-    <img src="https://github.st.com/user-attachments/assets/b614cfe6-c768-4495-8368-5fccf7bf12c5" alt="Signature verification" />
+<div align="center"> 
+  <img width="492" height="149" alt="image" src="https://github.com/user-attachments/assets/48bd2bba-6fb3-49c6-90cb-0f8dfb706c07" />
 </div>
 
 > **NOTE:**  
@@ -200,7 +200,7 @@ To authenticate data or the device itself, the STSAFE-A120 verifies digital sign
 For secure encrypted communications, the STSAFE-A120 can derive shared symmetric keys using the `Establish Key [Private Key Slot]` command, leveraging ECDH key agreement.
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/25b1e4fd-4ffe-4416-8780-e5f0758619e0" />
+  <img width="492" height="207" alt="image" src="https://github.com/user-attachments/assets/7f5af404-753e-45a3-a2ed-45e7ff033981" />
 </div>
 
 > **NOTE:**  
@@ -223,7 +223,7 @@ Hashing is applicable for:
 The following diagram illustrates hash processing interactions:
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/0ba7a9c8-9d85-4302-8dec-7b7ac73369cf" />
+  <img width="492" height="192" alt="image" src="https://github.com/user-attachments/assets/9a5d7c8c-2549-45a2-b447-5737fc0f725c" />
 </div>
 
 ### Random Number Generation
@@ -240,7 +240,7 @@ Random numbers are used for:
 The following diagram demonstrates random number generation interactions:
 
 <div align="center">
-    <img src="https://github.st.com/user-attachments/assets/1cbf71f6-69d3-4e1e-bc1b-91431c5955a1" alt="Random number generation" />
+  <img width="492" height="134" alt="image" src="https://github.com/user-attachments/assets/982b87fe-afcc-4daa-9ca2-d7e2bbb1bae1" /> 
 </div>
 
 ### Key Wrapping and Unwrapping
@@ -256,8 +256,8 @@ Key wrapping is utilized for:
 
 The following diagram illustrates secure envelope wrap/unwrap interactions:
 
-<div align="center">
-    <img src="https://github.st.com/user-attachments/assets/f0e165b8-1d8f-4a6c-9c29-d117b089ff9b" alt="Key wrapping and unwrapping" />
+<div align="center"> 
+  <img width="492" height="222" alt="image" src="https://github.com/user-attachments/assets/77b21e2f-037f-4b1b-9419-3d7da85b917c" />
 </div>
 
 ***
