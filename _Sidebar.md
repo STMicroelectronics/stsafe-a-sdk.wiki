@@ -10,7 +10,6 @@
 ### Hardware
 * [STSAFE-A120 Secure Element](https://www.st.com/en/secure-mcus/stsafe-a120.html#overview)
 * [X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
-* [Getting Started with X-NUCLEO-STSE01A1](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-HW-%5D-Getting-started-with-X%E2%80%90NUCLEO%E2%80%90ESE02A1)
 
 *** 
 ### STSAFE-A120 product description and use-cases
@@ -31,6 +30,7 @@
 
 ### Software
 * [Software Package Architecture](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-SW-%5D-Software-Package-Architecture)
+* [Getting Started with Software Package](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-HW-%5D-Getting-started-with-X%E2%80%90NUCLEO%E2%80%90ESE02A1)
 * [Project examples list](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-SW-%5D-Project-examples-list)
   * [Project template](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-Example-%5D-Project-template)
   * [Echo loop](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-Example-%5D-Echo-loop)
