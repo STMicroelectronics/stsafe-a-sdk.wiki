@@ -1,3 +1,7 @@
+<div align="center">
+  <img width="1774" height="1152" alt="image" src="https://github.com/user-attachments/assets/79081865-d077-4aed-b5a1-693a4196e267" />
+</div>
+
 
 The STSAFE-A120 Software Development Kit offers developers a collection of applicative examples demonstrating the use of the STSAFE-A120 secure element product line from STMicroelectronics.
 
