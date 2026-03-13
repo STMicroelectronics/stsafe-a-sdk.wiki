@@ -8,7 +8,7 @@ The software package includes a set of drivers, middleware, and examples for STM
 
 
 <div align="center">
-  <img src="./APK-_-Software-Package-Architecture/Software_package_architecture.png" alt="Software Package Architecture" />
+  <img width="758" height="604" alt="image" src="https://github.com/user-attachments/assets/a7369063-d3e4-4851-ba45-79a6302eb374" />
 </div>
 
 - **Application Layer**
@@ -20,7 +20,7 @@ The software package includes a set of drivers, middleware, and examples for STM
   - **[STM32 Cryptographic Library (CMOX)](https://www.st.com/en/embedded-software/x-cube-cryptolib.html)**
 
     The STM32 cryptographic library (CMOX) includes all the major security algorithms for encryption, hashing, message authentication, and digital signing.  
-    Installation and setup of the STM32 Cryptographic Middleware is detailed through [ReadMe.md](https://github.st.com/STInternal-CS-Authentication/STSAFE-A120-_-examples-_-internal/blob/main/Middleware/STM32-_-Cryptographic/ReadMe.md) in /Middleware/STM32-_-Cryptographic.
+    Installation and setup of the STM32 Cryptographic Middleware is detailed through [ReadMe.md](https://github.com/STMicroelectronics/STSAFE-A120_examples/blob/main/Middleware/STM32_Cryptographic/ReadMe.md) in /Middleware/STM32_Cryptographic.
 
   - **STSecureElement Library (STSELib)**
 
@@ -31,17 +31,5 @@ The software package includes a set of drivers, middleware, and examples for STM
 
   Optimized integrated peripheral drivers for STM32 MCUs, which can be used as a reference for porting the framework to other platforms.
 
-  ## Using the example software package
-  
-  Following prerequisites are required to make use of the example package 
-  
-  - <b>Hardware prerequisites</b> 
-    - STM32L452 NUCLEO board
-    - X-NUCLEO-STSAFEA1 expansion board 
-    - 1x micro USB cable 
-  
-  - <b>Software  prerequisites</b> 
-    - STM32CubeIDE
-    - STSE Software package
-    - Serial terminal PC software  (i.e. Teraterm)
+
  
