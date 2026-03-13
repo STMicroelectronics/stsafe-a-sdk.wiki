@@ -5,9 +5,7 @@ These secure elements are engineered to deliver authentication, confidentiality,
 
 STSAFE-A devices are compliant with stringent security certifications and are delivered as turnkey solutions, complete with pre-provisioned secrets and certificates, as well as comprehensive software libraries and drivers to facilitate secure and seamless integration into customer platforms.
 
-<div align="center">
-  <img src="./Product-_-STSAFE-A120 Product description/stsafe-a120-authentication-chip.avif" alt="STSAFE-A120 authentication chip" />
-</div>
+<img width="387" height="288" alt="image" src="https://github.com/user-attachments/assets/ecaa101b-ace1-4752-ac0c-5877b49bde21" />
 
 ## Product Feature Set
 
@@ -83,10 +81,10 @@ During personalization, various device attributes can be set according to the cu
 This ensures that each device is uniquely tailored for its intended application and security profile.
 
 The following attributes can be configured in each personalization profile :
-- [Private key table and leaf certificates](https://github.st.com/STInternal-CS-Authentication/STSAFE-A120-_-examples-_-internal/wiki/STSAFE-A120-private-key-table-and-certificates)
-- [Symmetric key table]()
-- [Generic Public Key Table]()
-- [Host key provisioning command access conditions and encryption flags]()
+- [Private key table and leaf certificates](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Private-key-table)
+- [Generic Public Key Table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Generic-public-key-table)
+- [Host key provisioning command access conditions and encryption flags](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-Host-secure-channel)
+- [Symmetric key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Symmetric-key-table)
 - Generic device configuration (I²C parameters, Low power mode & password protection)
 
 For customers who require a generic product evaluation or whose end-products are not intended to operate under a public key infrastructure (PKI) with STMicroelectronics as the certificate authority (CA) or intermediate CA provider, a generic personalization profile (SPL05) is available.  
@@ -94,6 +92,6 @@ For more details, refer to the documentation section: @subpage STSAFE-A120-_-How
 
 For further information regarding device personalization, provisioning options, or to discuss your specific requirements, please contact your local STMicroelectronics sales representative.
 
-_-
+---
 
 © 2025 STMicroelectronics – All rights reserved
