@@ -3,7 +3,7 @@ The echo loop is a fundamental mechanism used to verify communication integrity,
 By continuously sending randomized messages from the host to the STSAFE-A120 and receiving the echoed responses, users can validate both the hardware and software integration of the SE in real-world scenarios.
 
 <div align="center">
-  <img src="./Example-_-Echo-loop/Echo_loop_example.png" alt="Echo loop example" />
+    <img width="407" height="174" alt="image" src="https://github.com/user-attachments/assets/79d7b7d3-b97a-4697-b632-9bdcab023096" />
 </div>
 
 ## Example Flowchart
@@ -11,7 +11,7 @@ By continuously sending randomized messages from the host to the STSAFE-A120 and
 The following flowchart outlines the detailed steps performed by the echo loop example application:
 
 <div align="center">
-  <img src="./Example-_-Echo-loop/Echo_loop_flowchart.svg" alt="Echo loop flowchart" />
+    <img width="975" height="635" alt="image" src="https://github.com/user-attachments/assets/e1b6a257-51b7-4f88-afd9-9e3929a04883" />
 </div>
 
 ## Host Terminal Output
