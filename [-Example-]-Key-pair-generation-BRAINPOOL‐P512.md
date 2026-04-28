@@ -9,7 +9,7 @@ It provides 256-bit security with relatively medium key sizes (512 bits), making
 The following flowchart illustrates the BRAINPOOL P-512 key pair generation and signature verification process:
 
 <div align="center">
-        <img src="https://github.st.com/user-attachments/assets/4b2db6f5-0fcd-49c6-84bc-080492db1652" alt="Key pair generation BRAINPOOL-P512 flowchart" />
+    <img width="739" height="717" alt="image" src="https://github.com/user-attachments/assets/af4f9cf4-9d18-4b64-bc99-16f463a7e529" />
 </div>
 
 
