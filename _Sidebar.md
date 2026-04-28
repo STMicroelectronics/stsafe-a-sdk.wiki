@@ -9,7 +9,7 @@
 
 ### STSAFE-A Product Description
 * [STSAFE-A120 Secure Element](https://www.st.com/en/secure-mcus/stsafe-a120.html#overview)
-* [STSAFE-A110 Secure Element(https://www.st.com/en/secure-mcus/stsafe-a110.html)
+* [STSAFE-A110 Secure Element](https://www.st.com/en/secure-mcus/stsafe-a110.html)
 * [Feature Description](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Product-description)
   * [Private key table and certificates](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Private-key-table)
   * [Generic Public key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Generic-public-key-table)
