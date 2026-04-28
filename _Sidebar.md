@@ -25,9 +25,9 @@
 
 ***
 
-### STSAFE-A Hardware
-* [STSAFE-A120 : X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
-* [STSAFE-A110 : X-NUCLEO-SAFEA1](https://www.st.com/en/evaluation-tools/x-nucleo-safea1.html)
+### STSAFE-A Hardware ecosystem
+* STSAFE-A120 : [X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
+* STSAFE-A110 : [X-NUCLEO-SAFEA1](https://www.st.com/en/evaluation-tools/x-nucleo-safea1.html)
 
 ***
 
