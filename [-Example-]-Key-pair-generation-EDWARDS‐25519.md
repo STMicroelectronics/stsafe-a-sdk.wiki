@@ -9,7 +9,9 @@ It is designed to be fast, secure against timing attacks, and requires no random
 The following flowchart illustrates the Ed25519 key pair generation and signature verification process:
 
 <div align="center">
-   <img width="739" height="717" alt="image" src="https://github.com/user-attachments/assets/1a669498-59ce-42ec-b401-f07be1b2cb61" />/div>
+   <img width="739" height="717" alt="image" src="https://github.com/user-attachments/assets/1a669498-59ce-42ec-b401-f07be1b2cb61" />
+</div>
+
 ## Host Terminal Output
 
 Upon execution, the host terminal displays the key generation process and signature verification results:
