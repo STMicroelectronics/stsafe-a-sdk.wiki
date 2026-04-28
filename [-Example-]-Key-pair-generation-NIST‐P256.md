@@ -8,7 +8,7 @@ It provides 128-bit security with relatively small key sizes (256 bits), making 
 
 The following flowchart illustrates the NIST P-256 key pair generation and signature verification process:
 
-![image](https://github.st.com/user-attachments/assets/cc978e23-b871-45c3-a8d4-62b670d47042)
+<img width="739" height="717" alt="image" src="https://github.com/user-attachments/assets/9e601ede-b04a-467c-bad5-53719c9c500d" />
 
 ## Host Terminal Output
 
