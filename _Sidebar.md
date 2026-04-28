@@ -13,8 +13,8 @@
 
 *** 
 
-### Documentation
-* [Product Description](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Product-description)
+### STSAFE-A Product Description
+* [Feature Description](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Product-description)
   * [Private key table and certificates](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Private-key-table)
   * [Generic Public key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Generic-public-key-table)
   * [Host Secure channel](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE%E2%80%90A120-%5D-Host-secure-channel)
