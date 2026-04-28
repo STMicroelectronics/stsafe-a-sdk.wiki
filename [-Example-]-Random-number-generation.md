@@ -7,7 +7,7 @@ This example guides you through the process of initializing the STSAFE-A120 devi
 
 The following flowchart illustrates the main steps involved in the random number generation process:
 
-![image](https://github.st.com/user-attachments/assets/0401b382-5be2-41fd-85db-a7a9c5319e53)
+<img width="289" height="373" alt="image" src="https://github.com/user-attachments/assets/9aa0805b-98b2-462b-a2f4-cf3bf544505d" />
 
 ## Execution and Output
 
