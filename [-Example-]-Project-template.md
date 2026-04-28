@@ -8,7 +8,7 @@ The template demonstrates the essential setup steps required for any STSAFE-A120
 The following flowchart illustrates the basic template structure:
 
 <div align="center">
-  <img src="./Example-_-Project-template/Project_template_flowchart.svg" alt="Project template flowchart" />
+    <img width="528" height="229" alt="image" src="https://github.com/user-attachments/assets/8a97e453-3196-49b5-8abd-77d8938d51cd" />
 </div>
 
 ## Template Code Structure
@@ -25,7 +25,7 @@ The template provides the following structure:
 int main(void) {
 
     /* Initialize Terminal */
-    apps-_-terminal-_-init(115200);
+    apps_terminal_init(115200);
 
     while (1) {
         /* Infinite loop - add your application code here */
