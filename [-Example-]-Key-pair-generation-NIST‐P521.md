@@ -9,7 +9,7 @@ It provides 256-bit security with relatively medium key sizes (521 bits), making
 The following flowchart illustrates the NIST P-521 key pair generation and signature verification process:
 
 <div align="center">
-        <img src="https://github.st.com/user-attachments/assets/caf269e4-a436-460c-a48d-22cc5a483fab" alt="Key pair generation NIST-P521 flowchart" />
+    <img width="739" height="717" alt="image" src="https://github.com/user-attachments/assets/13e13735-377d-49e4-a7dc-34c87caf5ec3" />
 </div>
 
 
