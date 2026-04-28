@@ -1,19 +1,15 @@
 
-# STSAFE-A120 SDK
+# STSAFE-A SDK
 
 ***
 
 * [Home](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki)
 
-***
-
-### Hardware
-* [STSAFE-A120 Secure Element](https://www.st.com/en/secure-mcus/stsafe-a120.html#overview)
-* [X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
-
 *** 
 
 ### STSAFE-A Product Description
+* [STSAFE-A120 Secure Element](https://www.st.com/en/secure-mcus/stsafe-a120.html#overview)
+* [STSAFE-A110 Secure Element(https://www.st.com/en/secure-mcus/stsafe-a110.html)
 * [Feature Description](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Product-description)
   * [Private key table and certificates](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Private-key-table)
   * [Generic Public key table](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-STSAFE-A120-%5D-Generic-public-key-table)
@@ -29,7 +25,13 @@
 
 ***
 
-### Software
+### STSAFE-A Hardware
+* [STSAFE-A120 : X-NUCLEO-ESE01A1](https://www.st.com/en/evaluation-tools/x-nucleo-ese01a1.html)
+* [STSAFE-A110 : X-NUCLEO-SAFEA1](https://www.st.com/en/evaluation-tools/x-nucleo-safea1.html)
+
+***
+
+### STSAFE-A Software package description
 * [Software Package Architecture](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-SW-%5D-Software-Package-Architecture)
 * [Getting Started with Software Package](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-HW-%5D-Getting-started-with-X%E2%80%90NUCLEO%E2%80%90ESE02A1)
 * [Project examples list](https://github.com/STMicroelectronics/STSAFE-A120_examples/wiki/%5B-SW-%5D-Project-examples-list)
